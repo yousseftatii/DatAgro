@@ -1,0 +1,4 @@
+tax_code,description,typical_rate_pct
+VAT,Taxe sur la Valeur Ajoutée (appliquée à la vente finale),7
+AGR_INCOME,Taxe agricole des petites entreprises retenue,2
+LUXURY,Taux élevé pour les produits premium (rare),19
